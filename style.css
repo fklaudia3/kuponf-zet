@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url('background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  text-align: center;
+}
+#login-screen, #coupon-screen {
+  backdrop-filter: blur(3px);
+  padding-top: 80px;
+}
+.coupon-container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.coupon {
+  background: rgba(0,0,0,0.45);
+  padding: 16px;
+  margin: 12px 0;
+  border-radius: 10px;
+  font-size: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+button.redeem {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}

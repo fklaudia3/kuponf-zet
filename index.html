@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="style.css" />
+<title>Kuponfüzet</title>
+</head>
+<body>
+
+<div id="login-screen">
+  <h1>Boldog 32. Szülinapot Áki (Papi) 😘</h1>
+  <p>Kérlek add meg a jelszót:</p>
+  <input type="password" id="passwordInput" placeholder="Jelszó" />
+  <button id="loginBtn">Belépés</button>
+  <p id="wrongPass" style="color:red; display:none;">Helytelen jelszó!</p>
+</div>
+
+<div id="coupon-screen" style="display:none;">
+  <h1 class="title">Boldog 32. Szülinapot Áki (Papi) 😘</h1>
+  <h2 class="subtitle">1x használatos kuponok</h2>
+
+  <div id="couponList" class="coupon-container"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
